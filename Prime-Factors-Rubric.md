@@ -323,6 +323,21 @@ it('should return an array', function () {
   it('should only accept a parameter of type "number"', function () {
     expect(primeFactors.bind(primeFactors, 'string')).to.throw(TypeError);
   });
+});
+```
+
+```
+  ...
+
+  if (isNaN(number)) {
+    throw new TypeError('Invalid parameter: Only parameters of type "number" allowed');
+  }
+
+  if (number % 1 !== 0 || number < 0) {
+    throw new Error('Invalid parameter: Only positive integers allowed');
+  }
+
+  ...
 ```
 
 
